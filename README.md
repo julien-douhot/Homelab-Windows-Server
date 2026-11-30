@@ -20,3 +20,12 @@ Simulation d'un environnement d'entreprise pour maîtriser la gestion d'un annua
 - [ ] Création des utilisateurs et groupes
 - [ ] Configuration du DHCP
 - [ ] Jointure d'un client Windows 11 au domaine
+
+
+# 📜 Liste des scripts PowerShell
+
+Voici les scripts d'automatisation Active Directory créés pour ce labo :
+
+* **`01_Create_Users.ps1`** : Création en masse des utilisateurs de base (Direction, Compta, IT, RH).
+* **`02_Assign_Attribution_droits_transverses.ps1`** : Attribution de droits transverses. Crée le groupe `IT_Admins` et y ajoute Tony Stark (bien qu'il soit dans l'OU Direction).
+* **`03_Delete_User.ps1`** : Script de suppression sécurisée d'un utilisateur (Offboarding).
