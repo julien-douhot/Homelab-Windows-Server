@@ -15,8 +15,8 @@ Simulation d'un environnement d'entreprise pour maîtriser la gestion d'un annua
 ## 📝 Progression du Lab
 - [x] Installation de Windows Server 2025
 - [x] Configuration IP statique (192.168.4.10)
-- [ ] Installation des rôles AD DS, DHCP, DNS
-- [ ] Promotion en Contrôleur de Domaine (lab.local)
+- [x] Installation des rôles AD DS, DHCP, DNS
+- [x] Promotion en Contrôleur de Domaine (lab.local)
 - [ ] Création des utilisateurs et groupes
 - [ ] Configuration du DHCP
 - [ ] Jointure d'un client Windows 11 au domaine
