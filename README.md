@@ -51,12 +51,17 @@ graph TD
 - [ ] Création de GPO (Group Policy Objects) de base
 
 ## 📜 Liste des scripts PowerShell
-Voici les scripts d'automatisation Active Directory créés pour ce labo :
+Voici les scripts d'automatisation Active Directory créés pour ce labo et le support informatique en général :
 
 * **`01_Create_Users.ps1`** : Création en masse des utilisateurs de base (Direction, Compta, IT, RH).
 * **`02_Assign_Attribution_droits_transverses.ps1`** : Attribution de droits transverses. Crée le groupe `IT_Admins` et y ajoute Tony Stark.
 * **`03_Delete_User.ps1`** : Script de suppression sécurisée d'un utilisateur (Offboarding).
 * **`04_Join_Domain_Client.ps1`** : Commande automatisée de jonction d'un client au domaine via PowerShell (`Add-Computer`).
+* **`05_Get_Inactive_Users.ps1`** : Audit des comptes utilisateurs inactifs depuis plus de 90 jours.
+* **`06_Export_Disabled_Accounts.ps1`** : Export CSV des comptes désactivés pour audit.
+* **`07_Reset_DNS_Cache.ps1`** : Vidage du cache DNS à distance sur un poste client.
+* **`08_Get_Computer_Info.ps1`** : Récupération des informations système d'un PC distant (IP, disque, RAM).
+* **`09_Unlock_Account.ps1`** : Déverrouillage rapide d'un compte utilisateur bloqué dans l'AD.
 
 ##💡 Notes d'Architecture
 Jonction manuelle vs Automatisation : La jonction manuelle via l'interface graphique (GUI) est utile pour l'apprentissage, mais n'est pas scalable en entreprise. En production, l'intégration se fait via PowerShell (Add-Computer), des GPO, ou des outils de déploiement comme Microsoft Intune / SCCM.
