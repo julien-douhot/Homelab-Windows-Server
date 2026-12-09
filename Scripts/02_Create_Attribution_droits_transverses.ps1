@@ -2,7 +2,7 @@
 # Objectif : Créer le groupe IT_Admins et y ajouter un utilisateur existant (Tony Stark) pour que cette utilisateur puisse avoir accès à deux groupes différents
 
 $UtilisateurCible = "t.stark"
-$NomDuGroupe = "IT_Admins"
+$NomDuGroupe = "IT_Admins" 
 
 # 1. Vérifier que l'utilisateur existe avant de faire quoi que ce soit
 if (Get-ADUser -Filter "SamAccountName -eq '$UtilisateurCible'" -ErrorAction SilentlyContinue) {
