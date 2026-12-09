@@ -12,4 +12,4 @@ if (Get-ADUser -Filter "SamAccountName -eq '$UtilisateurASupprimer'" -ErrorActio
     
 } else {
     Write-Host "Erreur : L'utilisateur $UtilisateurASupprimer n'existe pas dans l'annuaire." -ForegroundColor Red
-}
+} 
