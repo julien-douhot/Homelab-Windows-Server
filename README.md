@@ -15,6 +15,7 @@ Simuler un environnement d'entreprise pour maîtriser la gestion d'un annuaire A
 Voici la topologie de mon environnement de labo :
 
 ```mermaid
+
 graph TD
     subgraph "Réseau Hôte (MacBook Pro)"
         Internet((Internet))
@@ -38,7 +39,9 @@ graph TD
     SRV1 -.->|Authentification & DNS| CLI01
 ```
 ## 🗂️ Structure de l'Active Directory (entreprise.local)
-Unités d'Organisation (OU) et Utilisateurs
+
+### Unités d'Organisation (OU) et Utilisateurs
+
 Mon annuaire est structuré pour refléter les départements de l'entreprise :
 
 OU=Direction : Tony Stark
@@ -49,7 +52,8 @@ OU=RH : Vision
 
 OU=IT : (Réservé aux futurs scripts / administrateurs)
 
-Groupes de Sécurité (Type : Security, Étendue : Global)
+### Groupes de Sécurité (Type : Security, Étendue : Global)
+
 La gestion des accès s'effectue par groupes pour simplifier l'administration et appliquer le principe du moindre privilège.
 
 Groupe GRP_Compta (OU=Comptabilité) : Membre Bruce Banner. Accès aux ressources comptables.
@@ -83,6 +87,7 @@ graph TD
     
     classDef note fill:#f9f,stroke:#333,stroke-width:2px;
     Transversalite[Note: Tony Stark est dans l'OU Direction<br>mais membre du groupe IT_Admins]:::note
+
 ```
 
 ## 📝 Progression du Lab
