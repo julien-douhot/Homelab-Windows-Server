@@ -61,7 +61,8 @@ Groupe GRP_Compta (OU=Comptabilité) : Membre Bruce Banner. Accès aux ressource
 Groupe GRP_RH (OU=RH) : Membre Vision. Accès aux ressources RH.
 
 Groupe IT_Admins (OU=IT) : Membre Tony Stark. Bien que Tony Stark soit situé dans l'OU=Direction, il fait partie de ce groupe pour obtenir des droits d'administration transverses (principe de transversalité inter-OU).
-```
+
+```mermaid
 graph TD
     Domain[entreprise.local]
     
@@ -84,9 +85,6 @@ graph TD
     Group_Compta -.-> User_Banner
     Group_RH -.-> User_Vision
     Group_IT -.-> User_Tony
-    
-    classDef note fill:#f9f,stroke:#333,stroke-width:2px;
-    Transversalite[Note: Tony Stark est dans l'OU Direction<br>mais membre du groupe IT_Admins]:::note
 
 ```
 
