@@ -37,7 +37,7 @@ graph TD
     Gateway --- CLI01
     SRV1 -.->|Authentification & DNS| CLI01
 ```
-🗂️ Structure de l'Active Directory (entreprise.local)
+## 🗂️ Structure de l'Active Directory (entreprise.local)
 Unités d'Organisation (OU) et Utilisateurs
 Mon annuaire est structuré pour refléter les départements de l'entreprise :
 
@@ -57,7 +57,7 @@ Groupe GRP_Compta (OU=Comptabilité) : Membre Bruce Banner. Accès aux ressource
 Groupe GRP_RH (OU=RH) : Membre Vision. Accès aux ressources RH.
 
 Groupe IT_Admins (OU=IT) : Membre Tony Stark. Bien que Tony Stark soit situé dans l'OU=Direction, il fait partie de ce groupe pour obtenir des droits d'administration transverses (principe de transversalité inter-OU).
-
+```
 graph TD
     Domain[entreprise.local]
     
@@ -83,6 +83,7 @@ graph TD
     
     classDef note fill:#f9f,stroke:#333,stroke-width:2px;
     Transversalite[Note: Tony Stark est dans l'OU Direction<br>mais membre du groupe IT_Admins]:::note
+```
 
 ## 📝 Progression du Lab
 - [x] Installation de Windows Server 2025
@@ -109,5 +110,5 @@ Voici les scripts d'automatisation Active Directory créés pour ce labo et le s
 * **`08_Get_Computer_Info.ps1`** : Récupération des informations système d'un PC distant (IP, disque, RAM).
 * **`09_Unlock_Account.ps1`** : Déverrouillage rapide d'un compte utilisateur bloqué dans l'AD.
 
-##💡 Notes d'Architecture
+## 💡 Notes d'Architecture
 Jonction manuelle vs Automatisation : La jonction manuelle via l'interface graphique (GUI) est utile pour l'apprentissage, mais n'est pas scalable en entreprise et source d'erreur. En production, l'intégration se fait via PowerShell (Add-Computer), des GPO, ou des outils de déploiement comme Microsoft Intune / SCCM.
